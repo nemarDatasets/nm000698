@@ -1,44 +1,14 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of mothers in mother-child pairs (Zhao 2022)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from mothers in 30 mother-child pairs, collected in a study of 3-year-old children's delay of gratification. The data are continuous-wave recordings at 760 and 850 nm, converted from Homer .nirs files to BIDS-NIRS (SNIRF) format. The release comprises about 7.7 hours of recording and 785 stimulus events.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm and stored as raw intensity in Homer .nirs files. These were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Optode positions were kept as stored in the source files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Zhao, Hui": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.19722649.v1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000698",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000698",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "mother-child pairs_mother data (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "199 MB (31 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in a mother-child study of 3-year-old children's delay of gratification. The data are continuous-wave raw intensity recordings at 760 and 850 nm, totalling about 7.7 hours. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm), originally stored as Homer .nirs files and converted to SNIRF 1.1 without filtering, resampling, or rescaling. Stimulus onsets were converted to events, and optode positions were kept as stored in the source files.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -58,5 +28,41 @@
       "term": "SNIRF"
     }
   ],
-  "source_hash": "8c114cd49e3f9564c7cd6836f87b3725f8e9d1c95134831d11b2205377ba707e"
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.19722649.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000698",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000698",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "396 MB (61 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".nirs",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt"
+  ],
+  "source_hash": "52f02725b5806aa9c9ec2f21d0949e8568d6668ae8d2a5dbf084690f40d515df"
 }
