@@ -1,0 +1,52 @@
+# mother-child pairs_mother data (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+3-year-old children's delay of gratification fNIRS
+
+## Source
+
+- Repository: figshare (figshare:19722649)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.19722649.v1
+- URL: https://figshare.com/articles/dataset/mother-child_pairs_mother_data/19722649
+- Creators (repository metadata): Zhao, Hui
+- Publication year: 2022
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 30 of 30 selected (nirs files in the release); subjects: 30; total duration: 7.742 h.
+- fNIRS recording files found by the census, by format: {'nirs': 30}. Only the nirs files were converted.
+- Tasks (BIDS task labels): unknown.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (Homer .nirs d).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 2640}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 30 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
+
+## Conversion
+
+- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 30 of 30 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+- Census position class: (b) 3D positions, subject/unstated frame.
+
+## Events
+
+- 785 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+
+## Known gaps
+
+- no associated paper identified.
+
