@@ -1,0 +1,87 @@
+{
+ "id": "figshare_19722649",
+ "qc_version": "qc-1",
+ "n_recordings": 30,
+ "n_read": 30,
+ "channels_per_recording": {
+  "88": 30
+ },
+ "n_subjects": 30,
+ "recordings_per_subject": {
+  "1": 30
+ },
+ "channels_per_subject_max": {
+  "88": 30
+ },
+ "sources_used": {
+  "16": 30
+ },
+ "detectors_used": {
+  "16": 30
+ },
+ "sd_pairs": {
+  "44": 30
+ },
+ "wavelengths": {
+  "760,850": 30
+ },
+ "channel_types_total": {
+  "raw": 2640
+ },
+ "channel_type_sets": {
+  "raw:88": 30
+ },
+ "short_pairs": {
+  "0": 30
+ },
+ "short_how": {
+  "3D distance < 15 mm": 30
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-F034/nirs/sub-F034_task-unknown_nirs.snirf",
+   "subject": "F034",
+   "why": [
+    "low SCI (z=-9.29)"
+   ]
+  },
+  {
+   "file": "sub-F042/nirs/sub-F042_task-unknown_nirs.snirf",
+   "subject": "F042",
+   "why": [
+    "low SCI (z=-5.13)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 2,
+ "outlier_subjects": [
+  {
+   "subject": "F034",
+   "z_sci": -9.29,
+   "z_cardiac": 2.09
+  },
+  {
+   "subject": "F042",
+   "z_sci": -5.13,
+   "z_cardiac": 10.11
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 2640,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.965639,
+  "cardiac_frac_median_of_recordings": 0.0291278,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}
