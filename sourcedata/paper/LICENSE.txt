@@ -1,0 +1,6 @@
+Repository record: mother-child pairs_mother data
+DOI: https://doi.org/10.6084/m9.figshare.19722649.v1
+Journal / year: n/a 2022
+File: 10.6084_m9.figshare.19722649.v1.txt: plain text of the copy at https://api.datacite.org/dois/10.6084%2Fm9.figshare.19722649.v1 (n/a); spans flagged by the privacy screen replaced by "[screened]".
+Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000698.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:37:14Z.
+Please cite the repository record; the licence terms above apply to these files.

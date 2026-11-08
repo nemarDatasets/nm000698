@@ -1,0 +1,105 @@
+{
+ "nm": "nm000698",
+ "written_utc": "2026-11-08T16:59:08Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000698",
+  "branch": "main",
+  "sha": "6549ebc277cb50a3c258c4e4461bd5d156e77049",
+  "commit_date": "2026-11-05T16:49:42+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:44:18Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.6084/m9.figshare.19722649.v1",
+  "title": "mother-child pairs_mother data",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.19722649.v1",
+  "indexed_text": "text/nm000698__9.txt",
+  "kind": "repository-record",
+  "first_author": "Zhao, Hui",
+  "year": 2022,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000698.txt",
+  "meta": "text/nm000698.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "figshare record 'mother-child pairs_mother data' (mothers' recordings of mother-child pairs)",
+    "deposit": "ReferencesAndLinks doi:10.6084/m9.figshare.19722649.v1",
+    "quote": "Title: mother-child pairs_mother data",
+    "location": "record",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.19722649.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.19722649.v1; record, paragraph 0 of text/nm000698__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "not stated in the record",
+    "deposit": "30 sub-* folders"
+   },
+   {
+    "what": "task",
+    "paper": "3-year-old children's delay of gratification (context of the recording)",
+    "deposit": "TaskName unknown",
+    "quote": "3-year-old children's delay of gratification fNIRS data",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.19722649.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.19722649.v1; record > description (Abstract), paragraph 4 of text/nm000698__9.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "not stated in the record",
+    "deposit": "16 src, 16 det, 44 pairs, 760/850 nominal, 10.17 Hz"
+   },
+   {
+    "what": "authors",
+    "paper": "Zhao, Hui (figshare creator)",
+    "deposit": "Authors: Zhao, Hui"
+   },
+   {
+    "what": "dates",
+    "paper": "figshare 2022",
+    "deposit": "Name 'Zhao 2022'"
+   }
+  ],
+  "note": "repository record only; the description names the children's task while the title says this record holds the mothers' data"
+ },
+ "fields": [
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults (mothers of 3-year-old children)",
+    "quote": "Title: mother-child pairs_mother data || 3-year-old children's delay of gratification fNIRS data",
+    "location": "record ; record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.19722649.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.19722649.v1; record, paragraph 0 of text/nm000698__9.txt] ; https://api.datacite.org/dois/10.6084%2Fm9.figshare.19722649.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.19722649.v1; record > description (Abstract), paragraph 4 of text/nm000698__9.txt]"
+   },
+   "verdict": "fill",
+   "note": "the record holds the mothers' data of mother-child pairs; the children's ages come from the description"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS of mothers in mother-child pairs (Zhao 2022)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

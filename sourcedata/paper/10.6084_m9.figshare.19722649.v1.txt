@@ -1,0 +1,32 @@
+# Plain text of the repository record: Zhao, Hui (first author) (2022). mother-child pairs_mother data. https://doi.org/10.6084/m9.figshare.19722649.v1
+# Source of this copy: https://api.datacite.org/dois/10.6084%2Fm9.figshare.19722649.v1 (version n/a), retrieved 2026-11-08T15:37:14Z; source sha256 282ecf73e553c99ace0d96f7051ad2c4bac26d1d11f72160c6d6f63929cff161.
+# Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: mother-child pairs_mother data
+
+Creators: Zhao, Hui
+
+Publisher: figshare; publication year 2022; DOI 10.6084/m9.figshare.19722649.v1; version None
+
+## record > rights
+
+Rights: Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/legalcode
+
+## record > description (Abstract)
+
+3-year-old children's delay of gratification fNIRS data
+
+## record > related identifiers
+
+IsIdenticalTo DOI 10.6084/m9.figshare.19722649
+
+## record > subjects
+
+Subject: Neuroscience and Physiological Psychology
+
+## record > description (figshare)
+
+3-year-old children's delay of gratification fNIRS data
