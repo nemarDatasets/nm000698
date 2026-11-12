@@ -1,0 +1,51 @@
+{
+ "base": "98d871ee623886b342a5f4437dc1fcfa943d8ac3",
+ "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
+ "inputs": {
+  "C": {
+   "base": "98d871ee623886b342a5f4437dc1fcfa943d8ac3",
+   "json_sha256": "547a67121d8f660e567d9effb3b4f7573f5f4238c67e711a2a68c8b84e34d846",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000698.json",
+   "ready_sha256": "f413e263f3e81c174139355daea1af35eccf3e1debcb2ea078742b694cd697bd"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {
+  "D": "montage QA fail: montage QA failed this tree: deposit in deposits_fail (entry code geomd0_v4, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )"
+ },
+ "results": {
+  "C": {
+   "codes_added": 1,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "*",
+     "finding": "event_codes status paper_not_accessible; mapped 0; papers: 10.1093/cercor/bhac484 (not_accessible); 10.1016/j.dcn.2026.101695 (oa_html); 10.6084/m9.figshare.19722649.v1 (deposit_txt)",
+     "quote": "",
+     "source": "audit317/paper_montage_1111/evidence/nm000698.json (paper round, miner D)"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-unknown_events.json"
+   ],
+   "n_levels": 1,
+   "payload_base": "98d871ee623886b342a5f4437dc1fcfa943d8ac3",
+   "per_file": [
+    {
+     "codes_added": 1,
+     "file": "task-unknown_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": [
+    "condition_1"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
