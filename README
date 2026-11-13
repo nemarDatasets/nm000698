@@ -61,7 +61,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 - Repository record: Zhao, Hui (first author) (2022). mother-child pairs_mother data. https://doi.org/10.6084/m9.figshare.19722649.v1
 - Association with this dataset: no-paper (data statement: figshare record 'mother-child pairs_mother data' (mothers' recordings of mother-child pairs) / deposit ReferencesAndLinks doi:10.6084/m9.figshar [...]; N: not stated in the record / deposit 30 sub-* folders; task: 3-year-old children's delay of gratification (context of the recording) / deposit TaskName unknown; device: not stated in the record / deposit 16 src, 16 det, 44 pairs, 760/850 nominal, 10.17 Hz; authors: Zhao, Hui (figshare creator) / deposit Authors: Zhao, Hui).
-- Checked against this deposit at commit 6549ebc277cb (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 6549ebc277cb (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.19722649.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
