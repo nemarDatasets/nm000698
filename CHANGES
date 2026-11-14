@@ -1,3 +1,7 @@
+1.0.5
+  - Name changed to "fNIRS of mothers from mother-child dyads in a delay-of-gratification study of young children (Zhao 2022)" (was "fNIRS of mothers in mother-child pairs (Zhao 2022)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.4
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
