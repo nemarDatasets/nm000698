@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of mothers in mother-child pairs (Zhao 2022)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from mothers in 30 mother-child pairs, collected in a study of 3-year-old children's delay of gratification. The data are continuous-wave recordings at 760 and 850 nm, converted from Homer .nirs files to BIDS-NIRS (SNIRF) format. The release comprises about 7.7 hours of recording and 785 stimulus events.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm and stored as raw intensity in Homer .nirs files. These were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Optode positions were kept as stored in the source files.",
+  "title": "fNIRS of mothers from mother-child dyads in a delay-of-gratification study of young children (Zhao 2022)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of mother-child dyads, collected in a delay-of-gratification study of 3-year-old children. Continuous-wave data were recorded at 760 and 850 nm with 16 sources and 16 detectors, and converted to BIDS-NIRS (SNIRF) format. The release includes raw intensity time series, probe positions and stimulus event markers.",
+  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm (about 10.17 Hz sampling, 16 sources, 16 detectors, 44 channel pairs) from mothers during the child's delay-of-gratification task. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,18 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "delay of gratification"
     },
     {
       "term": "mother-child dyads"
     },
     {
-      "term": "SNIRF"
+      "term": "hyperscanning"
+    },
+    {
+      "term": "early childhood"
+    },
+    {
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -64,5 +65,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "52f02725b5806aa9c9ec2f21d0949e8568d6668ae8d2a5dbf084690f40d515df"
+  "source_hash": "bf21f1000164a78a0af01e0236cb028c44297031bf69d6ae8de43f9b77f8073b"
 }
