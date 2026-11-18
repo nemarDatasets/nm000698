@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of mothers from mother-child dyads in a delay-of-gratification study of young children (Zhao 2022)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of mother-child dyads, collected in a study of delay of gratification in 3-year-old children. Continuous-wave raw intensity data at 760 and 850 nm were converted from Homer .nirs files to BIDS-NIRS (SNIRF), totaling about 7.7 hours of recordings with stimulus events.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 16 sources and 16 detectors (44 channel pairs) at 760 and 850 nm, sampled at about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling, and event onsets were exported to events.tsv.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of mother-child dyads, collected in a delay-of-gratification study of 3-year-old children. Continuous-wave raw intensity data at 760 and 850 nm (16 sources, 44 channel pairs, about 10.17 Hz) were converted from Homer .nirs files to BIDS-NIRS in SNIRF format. The recordings total about 7.7 hours and include 785 stimulus events.",
+  "methods_description": "Continuous-wave fNIRS with 16 sources and 16 detectors (44 source-detector pairs) at 760 and 850 nm, sampled at about 10.17 Hz. Raw Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,6 +14,11 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "delay of gratification"
     },
     {
@@ -21,9 +26,6 @@
     },
     {
       "term": "hyperscanning"
-    },
-    {
-      "term": "early childhood"
     },
     {
       "term": "SNIRF"
@@ -65,5 +67,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "03b126b7bcd7acbfa5db3b8e485c1dea8f77a4332628fc3b5bfda510f437c583"
+  "source_hash": "66e4a0983ad19c7c58b395dc7705e9521df5116bf8062320bcefb6789c128bcb"
 }
