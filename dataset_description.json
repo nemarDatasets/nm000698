@@ -24,5 +24,6 @@
       "URL": "https://figshare.com/articles/dataset/mother-child_pairs_mother_data/19722649"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Version": "1.0.8"
 }
