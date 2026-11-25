@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mother-child pairs_mother data (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of mother-child dyads, collected in the context of a delay-of-gratification study of 3-year-old children. The data are continuous-wave raw intensity recordings at 760 and 850 nm, converted to BIDS-NIRS in SNIRF format. This is a NEMAR copy of the public figshare release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 16 sources and 16 detectors (44 channel pairs) at wavelengths of 760 and 850 nm and a sampling rate of about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, with stimulus onsets written as events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of 3-year-old children, collected in a mother-child delay-of-gratification study. Only the mothers' recordings are included; the children's data are not part of this dataset. Continuous-wave raw intensity data at 760 and 850 nm were converted from Homer .nirs files to BIDS-NIRS (SNIRF) format. It supports research on the neural mechanisms of children's observational learning of delayed gratification.",
+  "methods_description": "Continuous-wave fNIRS recordings (16 sources, 16 detectors, 44 channel pairs, wavelengths 760 and 850 nm, about 10.17 Hz) were acquired from mothers during a delay-of-gratification task with their 3-year-old children. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,18 +14,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "delay of gratification"
     },
     {
       "term": "mother-child dyads"
     },
     {
-      "term": "hyperscanning"
+      "term": "observational learning"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -42,6 +40,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm000698",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1093/cercor/bhac484",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -65,5 +68,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4f7e504d6df58c9681b19ea05a873a560f9b1c896f83dc6b938da0326fd96ca7"
+  "source_hash": "a7f8dba7013e72965922522c983ac3d59cf9e62de9e545211d492d12fc46fdeb"
 }
