@@ -1,3 +1,6 @@
+1.0.10 2026-11-25
+  - Added verified EthicsApprovals (Institutional Review Board of the State Key Laboratory of Cognitive Neuroscience and Learning at Beijing Normal University) from primary paper Zhao et al. (2023, Cerebral Cortex, doi:10.1093/cercor/bhac484) to dataset_description.json and README Ethics section.
+
 1.0.9
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
