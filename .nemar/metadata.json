@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mother-child pairs_mother data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of 3-year-old children who took part in a delay-of-gratification study of mother-child dyads. Raw continuous-wave intensity data (760 and 850 nm) were converted from Homer .nirs files to BIDS-NIRS (SNIRF format), with event markers included. The data accompany research on young children's observational learning of delayed gratification.",
-  "methods_description": "fNIRS was recorded with 16 sources and 16 detectors (44 channel pairs) at about 10.17 Hz, using wavelengths of 760 and 850 nm. Homer .nirs raw intensity files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Stimulus onsets were written to events.tsv.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected in a study of delay of gratification in 3-year-old children. The raw continuous-wave intensity data (760 and 850 nm) were converted from Homer .nirs files to BIDS-NIRS (SNIRF format). The data accompany research on young children's observational learning of delayed gratification.",
+  "methods_description": "Mothers' fNIRS was recorded with 16 sources and 16 detectors (44 channel pairs) at wavelengths of 760 and 850 nm and a sampling rate of about 10.17 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Written informed consent was obtained and the protocol was approved by the Institutional Review Board of the State Key Laboratory of Cognitive Neuroscience and Learning at Beijing Normal University.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
