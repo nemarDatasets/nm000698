@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "mother-child pairs_mother data (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of 3-year-old children, collected in a mother-child delay-of-gratification study. Only the mothers' recordings are included; the children's data are not part of this dataset. Continuous-wave raw intensity data at 760 and 850 nm were converted from Homer .nirs files to BIDS-NIRS (SNIRF) format. It supports research on the neural mechanisms of children's observational learning of delayed gratification.",
-  "methods_description": "Continuous-wave fNIRS recordings (16 sources, 16 detectors, 44 channel pairs, wavelengths 760 and 850 nm, about 10.17 Hz) were acquired from mothers during a delay-of-gratification task with their 3-year-old children. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "title": "mother-child pairs_mother data",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of 3-year-old children, collected in a mother-child delay-of-gratification study. Recordings are continuous-wave raw intensity at 760 and 850 nm, converted from Homer .nirs files to BIDS-NIRS (SNIRF). The data support research on the neural mechanisms of children's observational learning of delayed gratification.",
+  "methods_description": "Continuous-wave fNIRS was recorded from mothers (16 sources, 16 detectors, 44 channel pairs, wavelengths 760 and 850 nm, about 10.17 Hz sampling). Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling, and 785 stimulus events were retained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,8 @@
       "term": "observational learning"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -68,5 +69,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a7f8dba7013e72965922522c983ac3d59cf9e62de9e545211d492d12fc46fdeb"
+  "source_hash": "6aca8f28a335be700990049793f0ab40b4c6ad0bc0aa405e8a128343f2706a04"
 }
