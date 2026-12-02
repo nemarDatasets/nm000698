@@ -1,4 +1,4 @@
-# mother-child pairs_mother data
+# Mother-child pairs: mother data
 
 In short: fNIRS of mothers from mother-child dyads in a delay-of-gratification study of young children (Zhao 2022).
 
@@ -49,7 +49,7 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 ## Conversion
 
 - Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included in sourcedata/subject_map.tsv.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 30 of 30 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted.
@@ -65,19 +65,19 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 
 ## Known gaps
 
-- no associated paper identified.
+- No per-subject demographic table is included in the source release. The associated primary publication is Zhao et al. (2023), Cerebral Cortex 33(10):6063-6076 (https://doi.org/10.1093/cercor/bhac484).
 
 ## Source data, code and quality checks (version 1.0.1)
 
 - sourcedata/figshare_19722649/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings. QC PNG plots are not included (removed in version 1.0.12; regenerable with the conversion code).
 
 ## Paper and verification
 
 - Repository record: Zhao, Hui (first author) (2022). mother-child pairs_mother data. https://doi.org/10.6084/m9.figshare.19722649.v1
-- Association with this dataset: no-paper (data statement: figshare record 'mother-child pairs_mother data' (mothers' recordings of mother-child pairs) / deposit ReferencesAndLinks doi:10.6084/m9.figshar [...]; N: not stated in the record / deposit 30 sub-* folders; task: 3-year-old children's delay of gratification (context of the recording) / deposit TaskName unknown; device: not stated in the record / deposit 16 src, 16 det, 44 pairs, 760/850 nominal, 10.17 Hz; authors: Zhao, Hui (figshare creator) / deposit Authors: Zhao, Hui).
+- Primary publication (linked subsequent to initial automated match): Zhao et al. (2023), Cerebral Cortex 33(10):6063-6076 (https://doi.org/10.1093/cercor/bhac484; Ethics statement quoted verbatim below). Initial repository-only metadata check summary: (data statement: figshare record 'mother-child pairs_mother data' (mothers' recordings of mother-child pairs) / deposit ReferencesAndLinks doi:10.6084/m9.figshar [...]; N: not stated in the record / deposit 30 sub-* folders; task: 3-year-old children's delay of gratification (context of the recording) / deposit TaskName unknown; device: not stated in the record / deposit 16 src, 16 det, 44 pairs, 760/850 nominal, 10.17 Hz; authors: Zhao, Hui (figshare creator) / deposit Authors: Zhao, Hui).
 - Checked against this deposit at commit 6549ebc277cb (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.19722649.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.

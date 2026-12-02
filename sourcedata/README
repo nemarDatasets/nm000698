@@ -1,4 +1,4 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR copy
 
 ## figshare_19722649/: the original release, exactly as downloaded
 
@@ -18,6 +18,6 @@ Every original file was screened (archives and office files member by member, HD
 - The BIDS validator does not read sourcedata/.
 
 
-## Changes in version 1.0.12 (2026-11-29)
+## Note on version 1.0.12 (2026-11-29)
 
-Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.12 for the list. The upstream record (SourceDatasets) still holds the original files.
+No files under sourcedata/ were modified in version 1.0.12; that release removed the three QC PNG plots under code/qc/ (see CHANGES 1.0.12).
