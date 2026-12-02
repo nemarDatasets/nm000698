@@ -1,4 +1,4 @@
-# mother-child pairs_mother data (Zhao, 2022)
+# mother-child pairs_mother data
 
 In short: fNIRS of mothers from mother-child dyads in a delay-of-gratification study of young children (Zhao 2022).
 
@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 3-year-old children's delay of gratification fNIRS
 
+
+## Citation and contact
+
+Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/dataset/mother-child_pairs_mother_data/19722649. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare:19722649)
@@ -16,6 +21,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Creators (repository metadata): Zhao, Hui
 - Publication year: 2022
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Institutional Review Board of the State Key Laboratory of Cognitive Neuroscience and Learning at Beijing Normal University; written informed consent obtained from the mothers of the children and the unfamiliar adults. Quoted from Zhao et al. (2023), Cerebral Cortex 33(10):6063-6076, doi:10.1093/cercor/bhac484, Materials and methods (Ethics statement, p. 6064; Code and data availability explicitly links https://figshare.com/authors/Hui_Zhao/12504598): "Written informed consent was obtained from the mothers of the children and the unfamiliar adults. The study protocol was approved by the Institutional Review Board [printed 'Broad'] of the State Key Laboratory of Cognitive Neuroscience and Learning at Beijing Normal University.".
+
+
+## At a glance
+
+- 30 participant(s); 30 SNIRF recording(s); task(s): unknown; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
