@@ -1,5 +1,5 @@
 {
-  "Name": "mother-child pairs_mother data",
+  "Name": "Mother-child pairs: mother data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -26,7 +26,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite Zhao, Hui (2022). \"mother-child pairs_mother data\". Figshare, https://doi.org/10.6084/m9.figshare.19722649.v1, Zhao et al. (2023), Cerebral Cortex 33(10):6063-6076, https://doi.org/10.1093/cercor/bhac484, and this NEMAR deposit.",
-  "Version": "1.0.16",
+  "Version": "1.0.17",
   "EthicsApprovals": [
     "Institutional Review Board of the State Key Laboratory of Cognitive Neuroscience and Learning at Beijing Normal University; written informed consent obtained from the mothers of the children and the unfamiliar adults. Quoted from Zhao et al. (2023), Cerebral Cortex 33(10):6063-6076, doi:10.1093/cercor/bhac484, Materials and methods (Ethics statement, p. 6064; Code and data availability explicitly links https://figshare.com/authors/Hui_Zhao/12504598): \"Written informed consent was obtained from the mothers of the children and the unfamiliar adults. The study protocol was approved by the Institutional Review Board [printed 'Broad'] of the State Key Laboratory of Cognitive Neuroscience and Learning at Beijing Normal University.\""
   ]

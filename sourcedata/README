@@ -3,7 +3,7 @@
 ## figshare_19722649/: the original release, exactly as downloaded
 
 - Source: figshare figshare:19722649, DOI https://doi.org/10.6084/m9.figshare.19722649.v1, URL https://figshare.com/articles/dataset/mother-child_pairs_mother_data/19722649
-- Title (repository metadata): mother-child pairs_mother data
+- Repository record title (verbatim; dataset_description.json Name renders it more readably, as the NEMAR reviewer asked on 2026-12-02): mother-child pairs_mother data
 - Retrieved: 2026-11-03T21:38:29Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
 - Files: 30 of 30 original files (206,547,632 of 206,547,632 bytes), same relative paths as released.
