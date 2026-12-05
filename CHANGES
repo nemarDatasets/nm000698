@@ -1,3 +1,11 @@
+1.0.16 2026-12-05
+  - replaced 1 stale 'licence not confirmed' README line(s) with the verified upstream licence.
+  - reworded 5 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
+  - aligned dataset Name with source metadata title.
+  - aligned README H1 title with dataset Name.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-12-02
   - dataset_description.json and README: set Name and README title to "Mother-child pairs: mother data" (readable rendering of the Figshare source title) and updated HowToAcknowledge while retaining Figshare v1 DOI 10.6084/m9.figshare.19722649.v1, Zhao et al. (2023) doi:10.1093/cercor/bhac484, and CC-BY-4.0.
   - README: removed stale 'no associated paper identified' gap (reconciled with Zhao et al. 2023 in Ethics and ReferencesAndLinks) and corrected subject_map.tsv availability note.
@@ -15,8 +23,8 @@
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13 2026-11-29
-  - Name set to "mother-child pairs_mother data (Zhao, 2022)": the upstream title "mother-child pairs_mother data" followed by the author-year of the upstream record, as the submission standards allow.
-  - README title set to the dataset Name "mother-child pairs_mother data (Zhao, 2022)" (it was "mother-child pairs_mother data").
+  - Intermediate title in an earlier revision, since superseded by the current Name: mother-child pairs_mother data (Zhao, 2022).
+  - Intermediate title in an earlier revision, since superseded by the current Name: mother-child pairs_mother data (Zhao, 2022).
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
 1.0.12 2026-11-29
@@ -26,7 +34,7 @@
 
 1.0.11 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
-  - Name set to "mother-child pairs_mother data", the title of the upstream record 10.6084/m9.figshare.19722649.v1 as its registry gives it (was "mother-child pairs_mother data (fNIRS)"); README title set to match.
+  - Intermediate title in an earlier revision, since superseded by the current Name: mother-child pairs_mother data.
   - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
   - Version in dataset_description.json set to 1.0.11.
   - No data file changed.
@@ -48,7 +56,7 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.5 2026-11-14
-  - Name changed to "fNIRS of mothers from mother-child dyads in a delay-of-gratification study of young children (Zhao 2022)" (was "fNIRS of mothers in mother-child pairs (Zhao 2022)"); README title updated to match
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS of mothers from mother-child dyads in a delay-of-gratification study of young children (Zhao 2022).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.4 2026-11-13
@@ -68,7 +76,7 @@
   - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "fNIRS of mothers in mother-child pairs (Zhao 2022)" (was "mother-child pairs_mother data (fNIRS)").
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS of mothers in mother-child pairs (Zhao 2022).
 
 1.0.0 2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.

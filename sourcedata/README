@@ -6,7 +6,7 @@
 - Title (repository metadata): mother-child pairs_mother data
 - Retrieved: 2026-11-03T21:38:29Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 30 of 30 original files (206,547,632 of 206,547,632 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 30 of 30 original files (206,547,632 of 206,547,632 bytes), same relative paths as released.
 - Checksums: figshare_19722649/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 30}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 32 files) are not part of the release and are not included.
 
