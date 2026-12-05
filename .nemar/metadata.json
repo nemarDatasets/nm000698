@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mother-child pairs_mother data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of 3-year-old children who took part in a delay-of-gratification study. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with continuous-wave intensity recorded at 760 and 850 nm at about 10.17 Hz, totalling about 7.7 hours. The data support research on the neural mechanisms of observational learning of delayed gratification in mother-child dyads.",
-  "methods_description": "Mothers' fNIRS was recorded with 16 sources and 16 detectors (44 channels) at 760 and 850 nm, sampled at about 10.17 Hz. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Written informed consent was obtained and the protocol was approved by an institutional review board at Beijing Normal University.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of 3-year-old children who took part in a mother-child delay-of-gratification study. Data were recorded as continuous-wave raw intensity at 760 and 850 nm and converted to BIDS-NIRS (SNIRF format) from the public figshare release. The recordings accompany a study of young children's observational learning of delayed gratification.",
+  "methods_description": "Continuous-wave fNIRS was recorded from mothers with 16 sources and 16 detectors (44 channel pairs per wavelength) at about 10.17 Hz, using wavelengths of 760 and 850 nm. The original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Stimulus onsets were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,6 +12,9 @@
   "keywords": [
     {
       "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "delay of gratification"
@@ -24,9 +27,6 @@
     },
     {
       "term": "hyperscanning"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -70,5 +70,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "68f5f0f75e3c696de8ecde057dcd6d7ead9bc55bbce8a5d0a0392f9b153f2944"
+  "source_hash": "62c2210c67f090554faacf110f02b077577cd1f6f857cf5aa3492b330389e6c1"
 }
