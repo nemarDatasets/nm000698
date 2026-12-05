@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label: the source participant code (F###) from the source file name, unchanged"
   }
 }
