@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: mother data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of 3-year-old children, collected in a mother-child delay-of-gratification study. Data are continuous-wave raw intensity recordings at 760 and 850 nm (about 10.17 Hz, 16 sources, 16 detectors), converted from Homer .nirs files to BIDS-NIRS (SNIRF) without altering the signal. The data accompany research on young children's observational learning of delayed gratification.",
-  "methods_description": "Mothers' fNIRS data were recorded with continuous-wave raw intensity at 760 and 850 nm and a sampling rate of about 10.17 Hz. The setup had 16 sources, 16 detectors and 44 channel pairs. Original Homer .nirs (MATLAB) files were converted to SNIRF 1.1 without filtering, resampling, or rescaling, and event onsets were kept as stimulus markers.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected during a delay-of-gratification study of 3-year-old children. The data were converted from the public figshare release (Homer .nirs) to BIDS-NIRS with SNIRF files. The recordings use continuous-wave intensity at 760 and 850 nm and include stimulus event markers.",
+  "methods_description": "Continuous-wave fNIRS was recorded at about 10.17 Hz with wavelengths of 760 and 850 nm. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Optode positions stored in the source files were retained. Events come from the Homer stimulus onsets.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -70,5 +70,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "db5222bb726b5d0864cdce723121a70395a3b0a000e6119927c983245e78f09d"
+  "source_hash": "eae74dd37af9a55972b6c7bd90bbcb166469ff31ba8308ebfe9bcea748b8db90"
 }
