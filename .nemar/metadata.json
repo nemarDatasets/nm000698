@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: mother data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected during a delay-of-gratification study of 3-year-old children. The data were converted from the public figshare release (Homer .nirs) to BIDS-NIRS with SNIRF files. The recordings use continuous-wave intensity at 760 and 850 nm and include stimulus event markers.",
-  "methods_description": "Continuous-wave fNIRS was recorded at about 10.17 Hz with wavelengths of 760 and 850 nm. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Optode positions stored in the source files were retained. Events come from the Homer stimulus onsets.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected in a study of delay of gratification and observational learning in young (3-year-old) children. The recordings are continuous-wave raw intensity data at 760 and 850 nm, converted from Homer .nirs files to BIDS-NIRS (SNIRF) without filtering or resampling. It is a NEMAR copy of a public figshare release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of about 10.17 Hz. Raw intensity data from Homer .nirs files were converted to SNIRF 1.1 with stimulus onsets as events and optode positions kept as stored in the source. The converted files were checked against the source and open with MNE-Python.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,9 +12,6 @@
   "keywords": [
     {
       "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
     },
     {
       "term": "delay of gratification"
@@ -27,6 +24,9 @@
     },
     {
       "term": "hyperscanning"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -70,5 +70,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "eae74dd37af9a55972b6c7bd90bbcb166469ff31ba8308ebfe9bcea748b8db90"
+  "source_hash": "a6d97de387ee57ccd00bc32bae8ebcbbf14d595bc3c835693d765c17adb618ab"
 }
