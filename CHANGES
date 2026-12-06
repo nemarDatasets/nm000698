@@ -1,3 +1,6 @@
+1.0.19 2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 1 entries are "not documented upstream") (enrich_events).
+
 1.0.18 2026-12-05
   - EthicsApprovals and README Ethics now quote the Ethics statement of Zhao et al. (2023), Cerebral Cortex, doi:10.1093/cercor/bhac484, exactly as printed (including "Review Broad"), read on the publisher's page; the earlier composed lead, the bracketed correction and the page reference were removed.
   - README: the "Licence and ethics status" and "Paper and verification" sections were replaced by short Licence and Associated article sections; the subject-label sentence now states that the source codes are kept unchanged.
