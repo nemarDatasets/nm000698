@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: mother data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected in a study of delay of gratification and observational learning in 3-year-old children. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with continuous-wave raw intensity recordings at 760 and 850 nm. Stimulus events are included in per-run events files.",
-  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) at about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Probe positions from the source files were retained, and stimulus onsets were written to events files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected in a study of delay of gratification and observational learning in 3-year-old children. Data are raw continuous-wave intensity at 760 and 850 nm, sampled at about 10.17 Hz. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release.",
+  "methods_description": "Mothers were recorded with continuous-wave fNIRS at two wavelengths (760 and 850 nm) and a sampling rate of about 10.17 Hz. The original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Stimulus onsets were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,21 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "delay of gratification"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "observational learning"
+      "term": "delay of gratification"
     },
     {
       "term": "mother-child dyads"
     },
     {
-      "term": "hyperscanning"
+      "term": "observational learning"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hyperscanning"
     }
   ],
   "related_identifiers": [
@@ -73,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4adbd0ebc2b6e62a2830cd5fe1c9af85a046f2d3b9d1b11fd26847732959e197"
+  "source_hash": "09210dd4329d8dc883cce80439ea9f9c1eefc7e44bc737dafc9ccb8c448e6416"
 }
