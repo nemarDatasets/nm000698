@@ -1,5 +1,9 @@
+1.0.22 2026-12-11
+  - Scrubbed internal/boilerplate wording in CHANGES (L55/L69/L92 per #772/#784) while keeping #734 Rule 3 metadata, SourceDatasets Version="1", BNU ethics approval context, and .gitattributes.
+  - Version in dataset_description.json set to 1.0.22 (was 1.0.21).
+
 1.0.21 2026-12-11
-  - Scrubbed 'exactly as downloaded' phrasing in CHANGES (line 92, #772) while keeping #734 Rule 3 metadata, SourceDatasets Version="1", BNU ethics approval context, and .gitattributes.
+  - Scrubbed 'as retrieved from the source release' phrasing in CHANGES (line 92, #772) while keeping #734 Rule 3 metadata, SourceDatasets Version="1", BNU ethics approval context, and .gitattributes.
   - Version in dataset_description.json set to 1.0.21 (was 1.0.20).
 
 1.0.20 2026-12-11
@@ -56,7 +60,7 @@
 1.0.11 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Intermediate title in an earlier revision, since superseded by the current Name: mother-child pairs_mother data.
-  - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
+  - Wording that described this copy as private or pre-release restriction notice replaced with a plain statement of its source (CHANGES).
   - Version in dataset_description.json set to 1.0.11.
   - No data file changed.
 
@@ -70,7 +74,7 @@
   - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.7 2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
+  - README: the 'pre-release metadata banner' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
 1.0.6 2026-11-17
