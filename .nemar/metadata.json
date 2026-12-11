@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: mother data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected in a study of delay of gratification and observational learning in young (3-year-old) children. The recordings are continuous-wave raw intensity data at 760 and 850 nm, converted from Homer .nirs files to BIDS-NIRS (SNIRF) without filtering or resampling. It is a NEMAR copy of a public figshare release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of about 10.17 Hz. Raw intensity data from Homer .nirs files were converted to SNIRF 1.1 with stimulus onsets as events and optode positions kept as stored in the source. The converted files were checked against the source and open with MNE-Python.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected in a study of delay of gratification in 3-year-old children. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release and holds raw continuous-wave intensity data at two wavelengths (760 and 850 nm), with event markers. The data accompany a study of young children's observational learning of delayed gratification.",
+  "methods_description": "Continuous-wave fNIRS was recorded at wavelengths of 760 and 850 nm with a sampling rate of about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Stimulus onsets were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,6 +12,9 @@
   "keywords": [
     {
       "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "delay of gratification"
@@ -23,10 +26,7 @@
       "term": "observational learning"
     },
     {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "SNIRF"
+      "term": "child development"
     }
   ],
   "related_identifiers": [
@@ -60,6 +60,7 @@
     "396 MB (61 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".nirs",
@@ -70,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a6d97de387ee57ccd00bc32bae8ebcbbf14d595bc3c835693d765c17adb618ab"
+  "source_hash": "3de517f2888544c94fc14a167d59eebbcbcf063aca73088d20a9a9f3813af93b"
 }
