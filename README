@@ -11,7 +11,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Citation and contact
 
-Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/dataset/mother-child_pairs_mother_data/19722649. This deposit is a signal-identical BIDS conversion of that release.
+Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/dataset/mother-child_pairs_mother_data/19722649. This deposit is a BIDS-NIRS (SNIRF) conversion of that release.
 
 ## Source
 
@@ -29,7 +29,7 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 
 ## At a glance
 
-- 30 participant(s); 30 SNIRF recording(s); task(s): unknown; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
+- 30 participant(s); 30 SNIRF recording(s); task(s): unknown; sampling 10.1725 Hz.
 
 ## Contents of this copy
 
