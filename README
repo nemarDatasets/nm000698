@@ -84,3 +84,7 @@ The Ethics statement of the associated article (Zhao et al., 2023, https://doi.o
 "Written informed consent was obtained from the mothers of the children and the unfamiliar adults. The study protocol was approved by the Institutional Review Broad of the State Key Laboratory of Cognitive Neuroscience and Learning at Beijing Normal University."
 
 The same text is recorded in `EthicsApprovals`.
+
+## Task Scope
+
+The 30 fNIRS recordings in this mother subset are labeled `task-unknown` because the linked delay-of-gratification study (https://academic.oup.com/cercor/article/33/10/6063/6958641) does not establish which specific experimental blocks or conditions these files contain; `task-unknown` is retained rather than guessing.
