@@ -1,3 +1,7 @@
+1.0.3	2026-12-20
+	- Documented exact per-recording BIDS channel count (88 NIRSCWAMPLITUDE channels per recording; 2,640 total across 30 recordings) in README.md.
+	- Verified official NEMAR CC-BY-4.0 LICENSE and fNIRS (SNIRF) metadata consistency.
+
 1.0.2	2026-12-20
 	- Removed the conversion scripts directory (it contained personal contact details); made README file layout and release notes describe the fNIRS (SNIRF) content accurately.
 
