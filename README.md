@@ -65,7 +65,7 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 
 - No per-subject demographic table is included in the source release. The associated primary publication is Zhao et al. (2023), Cerebral Cortex 33(10):6063-6076 (https://doi.org/10.1093/cercor/bhac484).
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data and quality checks (version 1.0.2)
 
 - sourcedata/figshare_19722649/: the original release files, unmodified (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 
@@ -88,4 +88,6 @@ The 30 fNIRS recordings in this mother subset are labeled `task-unknown` because
 
 ## File Organization
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `README.md`
-- `sub-*/eeg/`: BIDS-formatted EEG recordings and sidecar metadata.
+- `sub-*/nirs/`: BIDS-NIRS recordings (SNIRF) with channels, optodes, coordsystem and events sidecars.
+- `sourcedata/`: original release files (see sourcedata/README).
+- `derivatives/`: derivative files shipped with this release.

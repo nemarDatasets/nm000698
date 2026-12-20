@@ -1,5 +1,8 @@
 1.0.2	2026-12-20
-	- Removed conversion scripts from code/ and cleaned release notes.
+	- Removed the conversion scripts directory (it contained personal contact details); made README file layout and release notes describe the fNIRS (SNIRF) content accurately.
+
+1.0.1	2026-12-05
+	- Added sourcedata (original release files) and the associated article reference.
 
 1.0.0	2026-12-01
-	- Initial BIDS conversion of Mother-child pairs: mother EEG dataset.
+	- Initial BIDS-NIRS (SNIRF) conversion of the Mother-child pairs: mother data fNIRS release.
