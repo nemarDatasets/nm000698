@@ -38,7 +38,7 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 - Tasks (BIDS task labels): unknown.
 - Wavelengths (census, nm): 760; 850.
 - Signal type (census): raw CW intensity (Homer .nirs d).
-- BIDS channel types in the converted files: 88 `NIRSCWAMPLITUDE` channels per recording (44 source-detector pairs x 2 wavelengths; 2,640 total channel entries across all 30 recordings). `channels.tsv` units are `n/a` unless the SNIRF file states a `dataUnit`.
+- BIDS channel types in the converted files: 88 `NIRSCWAMPLITUDE` channels per recording (44 source-detector pairs x 2 wavelengths; 2,640 total channel entries across all 30 recordings), sampled at `10.17 Hz`. `channels.tsv` units are `n/a` unless the SNIRF file states a `dataUnit`.
 
 ## Participants
 
