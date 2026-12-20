@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: mother data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of 3-year-old children who took part in a delay-of-gratification study. Recordings are continuous-wave raw intensity at 760 and 850 nm, sampled at about 10.17 Hz, with a total duration of roughly 7.7 hours. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, supporting research on observational learning of delayed gratification in mother-child dyads.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) data from mothers in mother-child pairs, collected in a study of young children's observational learning of delayed gratification. The dataset is a BIDS-NIRS conversion of a public figshare release and accompanies a Cerebral Cortex article on the neurocomputational mechanisms of this learning.",
   "methods_description": "Raw continuous-wave fNIRS intensity was recorded at two wavelengths (760 and 850 nm) at about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Stimulus onsets were written to events.tsv, and optode positions were retained from the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -14,19 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "hyperscanning"
     },
     {
-      "term": "delay of gratification"
+      "term": "mother-child pairs"
     },
     {
       "term": "observational learning"
     },
     {
-      "term": "mother-child dyads"
+      "term": "delayed gratification"
     },
     {
-      "term": "hyperscanning"
+      "term": "child development"
     }
   ],
   "related_identifiers": [
@@ -69,5 +69,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "606ba6e84f95536710b96c6a037ad66da095944ff4dd18623e39f9c4a7a76219"
+  "source_hash": "3ea76fb64799e95d3f8ae4e171441392b8960ef455de5115c140029dfa5e8eca"
 }
