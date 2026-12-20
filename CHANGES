@@ -1,3 +1,8 @@
+1.0.5	2026-12-20
+	- Removed stale version 1.0.12 note (citing absent code/qc/ and CHANGES 1.0.12) and reviewer-facing prose from sourcedata/README.
+	- Scrubbed internal pipeline provenance strings from sourcedata/paper/LICENSE.txt and sourcedata/paper/10.6084_m9.figshare.19722649.v1.txt.
+	- Corrected Cerebral Cortex article URL in README.md to .../6958641 and expanded File Organization to list LICENSE, task-unknown_events.json, sourcedata/paper/, sourcedata/LICENCE-source.txt, and derivatives/neuralreport/ files.
+
 1.0.4	2026-12-20
 	- Stated exact per-recording sampling rate (10.17 Hz) alongside per-recording channel count (88 channels) in README.md.
 

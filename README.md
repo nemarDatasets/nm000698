@@ -72,7 +72,7 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 ## Associated article
 
 - Zhao et al. (2023), *Cerebral Cortex* 33(10):6063-6076, https://doi.org/10.1093/cercor/bhac484. Its data availability statement reads: "The data for this study are publicly accessible from figshare database (https://figshare.com/authors/Hui_Zhao/12504598)." This record's figshare author account is that page (author id 12504598). The article reports that "At the end, 30 mother–child pairs and 30 stranger–child pairs had valid data."
-- The article's text was read on the publisher's page (https://academic.oup.com/cercor/article/33/10/6063/6957059) on 2026-12-05.
+- The article's text was read on the publisher's page (https://academic.oup.com/cercor/article/33/10/6063/6958641) on 2026-12-05.
 
 ## Ethics
 
@@ -87,7 +87,7 @@ The same text is recorded in `EthicsApprovals`.
 The 30 fNIRS recordings in this mother subset are labeled `task-unknown` because the linked delay-of-gratification study (https://academic.oup.com/cercor/article/33/10/6063/6958641) does not establish which specific experimental blocks or conditions these files contain; `task-unknown` is retained rather than guessing.
 
 ## File Organization
-- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `README.md`
-- `sub-*/nirs/`: BIDS-NIRS recordings (SNIRF) with channels, optodes, coordsystem and events sidecars.
-- `sourcedata/`: original release files (see sourcedata/README).
-- `derivatives/`: derivative files shipped with this release.
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `task-unknown_events.json`, `CHANGES`, `README.md`, `LICENSE`: top-level BIDS metadata, event definitions, release notes, and official CC-BY-4.0 license.
+- `sub-*/nirs/` (30 subjects, `sub-F014` through `sub-F091`): BIDS-NIRS recordings (SNIRF, 88 channels at 10.17 Hz) with `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, `*_coordsystem.json`, and `*_events.tsv`.
+- `sourcedata/`: original Figshare release files (`sourcedata/figshare_19722649/`), provenance (`sourcedata/README`, `sourcedata/LICENCE-source.txt`), and repository metadata plain text (`sourcedata/paper/10.6084_m9.figshare.19722649.v1.txt`, `sourcedata/paper/LICENSE.txt`).
+- `derivatives/neuralreport/`: automated quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
