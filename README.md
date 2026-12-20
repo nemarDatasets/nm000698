@@ -65,7 +65,7 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 
 - No per-subject demographic table is included in the source release. The associated primary publication is Zhao et al. (2023), Cerebral Cortex 33(10):6063-6076 (https://doi.org/10.1093/cercor/bhac484).
 
-## Source data and quality checks (version 1.0.2)
+## Source data
 
 - sourcedata/figshare_19722649/: the original release files, unmodified (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 
