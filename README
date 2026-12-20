@@ -68,9 +68,6 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 ## Source data, code and quality checks (version 1.0.1)
 
 - sourcedata/figshare_19722649/: the original release files, unmodified (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings. QC PNG plots are not included (removed in version 1.0.12; regenerable with the conversion code).
 
 ## Associated article
 
