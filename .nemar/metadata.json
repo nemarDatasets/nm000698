@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Mother-child pairs: mother data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) data from mothers in mother-child pairs, collected in a study of young children's observational learning of delayed gratification. The dataset is a BIDS-NIRS conversion of a public figshare release and accompanies a Cerebral Cortex article on the neurocomputational mechanisms of this learning.",
-  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at two wavelengths (760 and 850 nm) at about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Stimulus onsets were written to events.tsv, and optode positions were retained from the source files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected in a study of delay of gratification in 3-year-old children. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with raw continuous-wave intensity at 760 and 850 nm. The specific task and conditions are not established by the source release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at about 10.17 Hz with wavelengths of 760 and 850 nm. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and stimulus onsets were stored as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,19 +14,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "hyperscanning"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "mother-child pairs"
+      "term": "delay of gratification"
+    },
+    {
+      "term": "mother-child dyads"
     },
     {
       "term": "observational learning"
-    },
-    {
-      "term": "delayed gratification"
-    },
-    {
-      "term": "child development"
     }
   ],
   "related_identifiers": [
@@ -48,7 +45,7 @@
     {
       "identifier": "10.1093/cercor/bhac484",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -69,5 +66,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3ea76fb64799e95d3f8ae4e171441392b8960ef455de5115c140029dfa5e8eca"
+  "source_hash": "f49a9d9e1fa3ddeafba8e919ca567ea4b0e322dd253d60a11056a1476a14103c"
 }
