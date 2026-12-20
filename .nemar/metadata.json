@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: mother data",
-  "description": "fNIRS recordings from 30 mothers in mother-child dyads, collected in a study of delay of gratification and observational learning in young (3-year-old) children. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release, with continuous-wave raw intensity at 760 and 850 nm (about 10.17 Hz). The recordings total roughly 7.7 hours across 30 participants.",
-  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm with a sampling rate of about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 with no filtering, resampling or rescaling. Stimulus onsets were written to events.tsv and optode positions were kept as stored in the source files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of 3-year-old children who took part in a delay-of-gratification study. Recordings are continuous-wave raw intensity at 760 and 850 nm, sampled at about 10.17 Hz, with a total duration of roughly 7.7 hours. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, supporting research on observational learning of delayed gratification in mother-child dyads.",
+  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at two wavelengths (760 and 850 nm) at about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Stimulus onsets were written to events.tsv, and optode positions were retained from the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,19 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "delay of gratification"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "mother-child dyads"
+      "term": "delay of gratification"
     },
     {
       "term": "observational learning"
     },
     {
-      "term": "hyperscanning"
+      "term": "mother-child dyads"
     },
     {
-      "term": "SNIRF"
+      "term": "hyperscanning"
     }
   ],
   "related_identifiers": [
@@ -69,5 +69,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e92dc6384882243c1eb33cc9d9a923baa102290473595f762f7967d5badfae42"
+  "source_hash": "606ba6e84f95536710b96c6a037ad66da095944ff4dd18623e39f9c4a7a76219"
 }
