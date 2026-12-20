@@ -1,2 +1,0 @@
-REVIEW PASS (code-review-expert review on the current tree, coordinator 2026-11-05T03:09:50Z)
-review: R6/reviews/figshare_19722649.md (VERDICT: PASS, P2/P3 follow-ups only)
