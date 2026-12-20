@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: mother data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers who were paired with their young children in a delay-of-gratification study. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release. The recordings are continuous-wave measurements at 760 and 850 nm, and they accompany a study of young children's observational learning of delayed gratification.",
-  "methods_description": "Continuous-wave fNIRS was recorded at wavelengths of 760 and 850 nm with 44 source-detector pairs (88 channels) at about 10.17 Hz. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. 30 recordings totaling 7.7 hours were converted.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected in a study of delay of gratification in 3-year-old children. Only the mothers' recordings are included; the children's data are not part of this dataset. Recordings are continuous-wave raw intensity data at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) from a public figshare release. The associated publication examines the neurocomputational mechanisms of young children's observational learning of delayed gratification.",
+  "methods_description": "Continuous-wave fNIRS was recorded at about 10.17 Hz with 44 source-detector pairs at two wavelengths (760 and 850 nm), giving 88 channels per recording. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Stimulus onsets were retained as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,6 +14,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "delay of gratification"
     },
     {
@@ -21,14 +24,6 @@
     },
     {
       "term": "observational learning"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -71,5 +66,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4577f1a32d375067c28b1d710a50b4d8eb4bad023705e01a0d5669a9196cacf8"
+  "source_hash": "926716b8b882f04779a09748fa7806db6784e194f6130fb90cac9e390e6d850f"
 }
