@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000698-blue)](https://doi.org/10.82901/nemar.nm000698)
+
 # Mother-child pairs: mother data
 
 In short: fNIRS of mothers from mother-child dyads in a delay-of-gratification study of young children (Zhao 2022).
