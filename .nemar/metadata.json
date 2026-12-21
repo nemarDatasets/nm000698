@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: mother data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of mother-child dyads, collected in a study of delay of gratification and observational learning in 3-year-old children. The data are continuous-wave recordings (760 and 850 nm, 44 source-detector pairs, ~10.17 Hz) converted to BIDS-NIRS in SNIRF format from the original figshare release.",
-  "methods_description": "Continuous-wave fNIRS recorded with 44 source-detector pairs at two wavelengths (760 and 850 nm), sampled at 10.1725 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were stored as events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of 3-year-old children who took part in a delay-of-gratification observational learning study. Continuous-wave recordings (760 and 850 nm, 44 source-detector pairs, about 10.17 Hz) were converted from Homer .nirs files to BIDS-NIRS (SNIRF). The data accompany a study of the neurocomputational mechanisms of young children's observational learning of delayed gratification.",
+  "methods_description": "Continuous-wave fNIRS was recorded at wavelengths of 760 and 850 nm with 44 source-detector pairs (88 channels) at a sampling rate of 10.1725 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and the source optode positions were retained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,19 +14,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "delay of gratification"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "mother-child dyads"
+      "term": "delay of gratification"
     },
     {
       "term": "observational learning"
     },
     {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "SNIRF"
+      "term": "mother-child dyads"
     }
   ],
   "related_identifiers": [
@@ -69,5 +66,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "29b0b553e6b8502ae3cb290badcdbce89a69013adfe17c76ff9044bf3818c6b8"
+  "source_hash": "a84952f7d0eda1842c46e513122b7b44fd33502ec87daea60eebf9b72c2ae346"
 }
