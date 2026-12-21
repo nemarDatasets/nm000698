@@ -38,7 +38,7 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 - Tasks (BIDS task labels): unknown.
 - Wavelengths (census, nm): 760; 850.
 - Signal type (census): raw CW intensity (Homer .nirs d).
-- BIDS channel types in the converted files: 88 `NIRSCWAMPLITUDE` channels per recording (44 source-detector pairs x 2 wavelengths; 2,640 total channel entries across all 30 recordings), sampled at `10.17 Hz`. `channels.tsv` units are `n/a` unless the SNIRF file states a `dataUnit`.
+- BIDS channel types in the converted files: 88 `NIRSCWAMPLITUDE` channels per recording (44 source-detector pairs x 2 wavelengths; 2,640 total channel entries across all 30 recordings), sampled at `10.1725 Hz`. `channels.tsv` units are `n/a` unless the SNIRF file states a `dataUnit`.
 
 ## Participants
 
@@ -73,6 +73,7 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 
 - Zhao et al. (2023), *Cerebral Cortex* 33(10):6063-6076, https://doi.org/10.1093/cercor/bhac484. Its data availability statement reads: "The data for this study are publicly accessible from figshare database (https://figshare.com/authors/Hui_Zhao/12504598)." This record's figshare author account is that page (author id 12504598). The article reports that "At the end, 30 mother–child pairs and 30 stranger–child pairs had valid data."
 - The article's text was read on the publisher's page (https://academic.oup.com/cercor/article/33/10/6063/6958641) on 2026-12-05.
+- Timestamps in the automated QC report (`derivatives/neuralreport/`), `sourcedata/` provenance records, and the article-access date above (2026-12-05) are processing or download/retrieval times, not recording or acquisition dates.
 
 ## Ethics
 
@@ -88,6 +89,6 @@ The 30 fNIRS recordings in this mother subset are labeled `task-unknown` because
 
 ## File Organization
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `task-unknown_events.json`, `CHANGES`, `README.md`, `LICENSE`: top-level BIDS metadata, event definitions, release notes, and official CC-BY-4.0 license.
-- `sub-*/nirs/` (30 subjects, `sub-F014` through `sub-F091`): BIDS-NIRS recordings (SNIRF, 88 channels at 10.17 Hz) with `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, `*_coordsystem.json`, and `*_events.tsv`.
+- `sub-*/nirs/` (30 subjects, `sub-F014` through `sub-F091`): BIDS-NIRS recordings (SNIRF, 88 channels at 10.1725 Hz) with `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, `*_coordsystem.json`, and `*_events.tsv`.
 - `sourcedata/`: original Figshare release files (`sourcedata/figshare_19722649/`), provenance (`sourcedata/README`, `sourcedata/LICENCE-source.txt`), and repository metadata plain text (`sourcedata/paper/10.6084_m9.figshare.19722649.v1.txt`, `sourcedata/paper/LICENSE.txt`).
 - `derivatives/neuralreport/`: automated quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
