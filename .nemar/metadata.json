@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: mother data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers in mother-child dyads, collected in a study of delay of gratification in 3-year-old children. The data are continuous-wave recordings (760 and 850 nm, 44 source-detector pairs, 10.17 Hz) converted from Homer .nirs files to BIDS-NIRS (SNIRF). This copy preserves the original figshare release and adds BIDS metadata and event files.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 44 source-detector pairs (88 channels) at 10.1725 Hz. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and 785 stimulus events were retained. Written informed consent was obtained and the protocol was approved by the Beijing Normal University institutional review board.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 mothers of mother-child dyads, collected in a study of delay of gratification and observational learning in 3-year-old children. The data are continuous-wave recordings (760 and 850 nm, 44 source-detector pairs, ~10.17 Hz) converted to BIDS-NIRS in SNIRF format from the original figshare release.",
+  "methods_description": "Continuous-wave fNIRS recorded with 44 source-detector pairs at two wavelengths (760 and 850 nm), sampled at 10.1725 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were stored as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,15 +20,13 @@
       "term": "mother-child dyads"
     },
     {
-      "term": "hyperscanning"
-    },
-    {
       "term": "observational learning"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hyperscanning"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -71,5 +69,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4dac0782e5bd8134936da35caf16139900e49d821ea8821ed9d1ae1252d0aecf"
+  "source_hash": "29b0b553e6b8502ae3cb290badcdbce89a69013adfe17c76ff9044bf3818c6b8"
 }
