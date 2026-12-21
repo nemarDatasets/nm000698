@@ -1,3 +1,6 @@
+1.0.7	2026-12-21
+	- README.md states both the exact 10.1725 Hz sidecar sampling rate and its two-decimal rounded 10.17 Hz summary value.
+
 1.0.6	2026-12-21
 	- Updated README.md and CHANGES to use the exact 10.1725 Hz sampling rate.
 	- Clarified in README.md that QC report, sourcedata/, and article-access timestamps are processing/retrieval times rather than recording/acquisition dates.

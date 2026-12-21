@@ -38,7 +38,7 @@ Zhao, Hui. "mother-child pairs_mother data". https://figshare.com/articles/datas
 - Tasks (BIDS task labels): unknown.
 - Wavelengths (census, nm): 760; 850.
 - Signal type (census): raw CW intensity (Homer .nirs d).
-- BIDS channel types in the converted files: 88 `NIRSCWAMPLITUDE` channels per recording (44 source-detector pairs x 2 wavelengths; 2,640 total channel entries across all 30 recordings), sampled at `10.1725 Hz`. `channels.tsv` units are `n/a` unless the SNIRF file states a `dataUnit`.
+- BIDS channel types in the converted files: 88 `NIRSCWAMPLITUDE` channels per recording (44 source-detector pairs x 2 wavelengths; 2,640 total channel entries across all 30 recordings), sampled at `10.1725 Hz` (reported as `10.17 Hz` when rounded to two decimals). `channels.tsv` units are `n/a` unless the SNIRF file states a `dataUnit`.
 
 ## Participants
 
@@ -89,6 +89,6 @@ The 30 fNIRS recordings in this mother subset are labeled `task-unknown` because
 
 ## File Organization
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `task-unknown_events.json`, `CHANGES`, `README.md`, `LICENSE`: top-level BIDS metadata, event definitions, release notes, and official CC-BY-4.0 license.
-- `sub-*/nirs/` (30 subjects, `sub-F014` through `sub-F091`): BIDS-NIRS recordings (SNIRF, 88 channels at 10.1725 Hz) with `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, `*_coordsystem.json`, and `*_events.tsv`.
+- `sub-*/nirs/` (30 subjects, `sub-F014` through `sub-F091`): BIDS-NIRS recordings (SNIRF, 88 channels at 10.1725 Hz / 10.17 Hz rounded) with `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, `*_coordsystem.json`, and `*_events.tsv`.
 - `sourcedata/`: original Figshare release files (`sourcedata/figshare_19722649/`), provenance (`sourcedata/README`, `sourcedata/LICENCE-source.txt`), and repository metadata plain text (`sourcedata/paper/10.6084_m9.figshare.19722649.v1.txt`, `sourcedata/paper/LICENSE.txt`).
 - `derivatives/neuralreport/`: automated quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
